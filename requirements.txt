@@ -1,0 +1,15 @@
+pandas
+numpy
+yfinance
+statsmodels
+scipy
+scikit-learn
+xgboost
+matplotlib
+seaborn
+openpyxl
+jupyter
+# Optional, for the LSTM and Chronos steps:
+tensorflow
+torch
+chronos-forecasting
